@@ -1,6 +1,6 @@
 {
     "name": "surfacephp/sqlite",
-    "description": "Transactional Android SQLite document collections",
+    "description": "Transactional SQLite document collections for mobile and desktop",
     "license": "MIT",
     "require": {
         "php": "^8.4",
@@ -14,6 +14,7 @@
     "extra": {
         "surfacephp": {
             "plugin": "sqlite",
+            "ios": {"libraries": ["sqlite3"]},
             "android": {
                 "class": "dev.surfacephp.plugins.sqlite.SQLite",
                 "sources": "android"
