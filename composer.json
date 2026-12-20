@@ -1,6 +1,7 @@
 {
     "name": "surfacephp/sqlite",
     "description": "Transactional SQLite document collections for mobile and desktop",
+    "type": "library",
     "license": "MIT",
     "require": {
         "php": "^8.4",

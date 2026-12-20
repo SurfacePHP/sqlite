@@ -1,7 +1,18 @@
-# SQLite
+<p align="center">
+  <a href="https://github.com/SurfacePHP/surface"><img src="docs/banner.svg" alt="SurfacePHP SQLite" width="100%"></a>
+</p>
 
-Transactional SQLite collections on Android, iOS, Linux, macOS and Windows. Private development package, `composer require surfacephp/sqlite:dev-main`
-after registering this repository as a Composer VCS source. Rebuild the native app.
+<p align="center"><strong>Transactional SQLite document collections for mobile and desktop</strong></p>
+
+<p align="center">
+  <a href="https://packagist.org/packages/surfacephp/sqlite"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/sqlite?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center"><a href="LICENSE">MIT</a> · <a href="https://opencollective.com/surfacephp">Sponsor SurfacePHP</a></p>
+
+Transactional SQLite collections on Android, iOS, Linux, macOS and Windows.
+
+Install with `composer require surfacephp/sqlite`. Rebuild the native app.
 
 ```php
 use Surface\SQLite\SQLite;
